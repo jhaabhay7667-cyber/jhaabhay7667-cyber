@@ -13,33 +13,20 @@
 
 ---
 
+
 ## 👨‍💻 ABOUT ME
 
-```python
-class AbhayJha:
+Hi! I'm **Abhay Kumar Jha**, a passionate Full Stack Developer and BCA student at Narula Institute of Technology.
 
-    def __init__(self):
-        self.name = "Abhay Kumar Jha"
-        self.username = "jhaabhay7667-cyber"
-        self.role = "Full Stack Developer"
-        self.education = "BCA Student"
-        self.college = "Narula Institute of Technology"
-        self.language = ["Python"]
-        self.interests = [
-            "Full Stack Development",
-            "Web Development",
-            "Frontend Development",
-            "Backend Development"
-        ]
-        self.strength = "Quick Learner"
-        self.hobbies = ["Coding", "Cricket", "Traveling"]
+- 🚀 Full Stack Developer
+- 🎓 BCA Student
+- 💻 Interested in Web Development
+- 🐍 Python Programmer
+- 🌱 Always learning new technologies.
+- ⚡ Quick Learner and Problem Solver.
 
-    def introduce(self):
-        return "Welcome to my GitHub Profile!"
+I love building creative projects and turning ideas into reality!
 
-me = AbhayJha()
-print(me.introduce())
-```
 
 - 🚀 Full Stack Developer passionate about building real-world applications.
 - 🎓 BCA Student at Narula Institute of Technology.
