@@ -17,24 +17,14 @@
 ## 👨‍💻 ABOUT ME
 
 Hi! I'm **Abhay Kumar Jha**, a passionate Full Stack Developer and BCA student at Narula Institute of Technology.
-
-- 🚀 Full Stack Developer
-- 🎓 BCA Student
-- 💻 Interested in Web Development
-- 🐍 Python Programmer
-- 🌱 Always learning new technologies.
-- ⚡ Quick Learner and Problem Solver.
-
-I love building creative projects and turning ideas into reality!
-
-
 - 🚀 Full Stack Developer passionate about building real-world applications.
 - 🎓 BCA Student at Narula Institute of Technology.
 - 💻 Interested in Frontend and Backend Development.
 - 🐍 Working with Python.
 - 🌱 Always learning and improving my development skills.
 - ⚡ Believe in learning by building projects.
-
+- ⚡ Quick Learner and Problem Solver.
+I love building creative projects and turning ideas into reality!
 ---
 
 ## ⚡ MY TECH STACK
